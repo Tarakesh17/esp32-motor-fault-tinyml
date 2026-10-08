@@ -10,7 +10,7 @@ Steady running can never false-alarm — it *is* the baseline.
 
 ## Paper
 
-`paper/MPMC_Paper_Final.pdf` — "Relative-Baseline Vibration Monitoring on a
+`paper/relative-baseline-vibration-monitoring-esp32-adxl345.pdf` — "Relative-Baseline Vibration Monitoring on a
 Low-Cost Microcontroller: Why Frozen Fault Classifiers Failed on an Unstable
 Small Motor" (6 pp, submitted to an Industrial IoT venue).
 
