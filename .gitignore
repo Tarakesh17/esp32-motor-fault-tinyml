@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.DS_Store
+*.mp4
+*.zip
+.env
+node_modules/
+build/
+*.bin
+*.hex
+*.elf

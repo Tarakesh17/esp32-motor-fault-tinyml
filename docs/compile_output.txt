@@ -1,0 +1,2 @@
+Sketch uses 1001339 bytes (76%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 50828 bytes (15%) of dynamic memory, leaving 276852 bytes for local variables. Maximum is 327680 bytes.

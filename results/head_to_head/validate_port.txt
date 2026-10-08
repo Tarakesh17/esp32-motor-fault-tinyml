@@ -1,0 +1,4 @@
+R1+R1b (the 13:51 log entry)                     LogReg LOSO mean=0.932 per-session=[1.0, 1.0, 0.76, 0.96, 0.96, 0.92]
+R1+R1b (the 13:51 log entry)                     RF     LOSO mean=0.939 per-session=[1.0, 1.0, 0.71, 1.0, 0.94, 0.98]
+R3 (files named in current train_baseline.py)    LogReg LOSO mean=0.850 per-session=[0.69, 0.76, 0.92, 0.84, 0.96, 0.94]
+R3 (files named in current train_baseline.py)    RF     LOSO mean=0.912 per-session=[0.69, 0.92, 1.0, 0.98, 0.96, 0.92]
