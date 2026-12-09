@@ -4,7 +4,9 @@ __pycache__/
 .venv/
 venv/
 .DS_Store
+# the short bench demo is tracked explicitly; other recordings stay ignored
 *.mp4
+!media/motor_fault_demo.mp4
 *.zip
 .env
 node_modules/

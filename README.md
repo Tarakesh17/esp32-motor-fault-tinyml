@@ -8,6 +8,15 @@ Steady running can never false-alarm — it *is* the baseline.
 > Prototype wellness/educational aid, not a medical device. No clinical or
 > industrial-safety claims. Small-motor demo only.
 
+## Demo video
+
+[![Motor fault detector demo](media/demo_thumbnail.jpg)](media/motor_fault_demo.mp4)
+
+Four-minute bench demo (narrated, subtitled): clear the saved model, train
+motor-off and healthy states from the browser dashboard, run the unstable-state
+self-test, then load the shaft and watch the node latch FAULT and recover. The
+motor runs from its own 12 V supply; the ESP32 is connected only to the ADXL345.
+
 ## Paper
 
 `paper/relative-baseline-vibration-monitoring-esp32-adxl345.pdf` — "Relative-Baseline Vibration Monitoring on a
@@ -36,6 +45,7 @@ Small Motor" (6 pp, submitted to an Industrial IoT venue).
 | `data/raw/` | 29 raw `record.py` CSVs (2026-08-23) |
 | `results/` | head-to-head, slow-onset, latency tables + figures |
 | `docs/` | flash/RAM report, bench protocols |
+| `media/` | 4-minute bench demo video + thumbnail |
 
 ## Results (scoped, reproducible)
 
