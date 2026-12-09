@@ -36,7 +36,7 @@ Not in the compile output. The firmware prints it live:
 - `[eng] ... heap=%u` every 5 s from the engine task
 - `[sys] heap=%u min=%u up=%lus` every 30 s from `loop()`
 
-Capture 2–3 of those lines over serial and quote free/min-free heap in the paper
+Capture 2–3 of those lines over serial and quote free/min-free heap in the report
 (e.g. "`[sys] heap=... min=...`" after 10 min of monitoring).
 
 ## Build environment (exact)

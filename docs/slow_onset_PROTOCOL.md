@@ -1,7 +1,7 @@
 # Item 8 — Slow-onset bench protocol (do this on hardware)
 
 Goal: find out whether small gradual mass additions get absorbed into V11's
-drift-following baseline instead of alarming. This is the paper's main stated
+drift-following baseline instead of alarming. This is the report's main stated
 limitation, so a real bench run here is worth more than extra simulation.
 
 ## What you need
@@ -32,7 +32,7 @@ limitation, so a real bench run here is worth more than extra simulation.
 - Run A: +1 flag / 60 s. Run B: +1 flag / 120 s (slower). Run C (control):
   all 10 flags at once → must alarm in ~2.6 s (proves the detector was armed).
 
-## What to record for the paper
+## What to record for the report
 
 - `slow_run*.csv` files + the mass schedule (times + grams).
 - For each run: alarm? (Y/N), time from first mass to alarm, baseline value at

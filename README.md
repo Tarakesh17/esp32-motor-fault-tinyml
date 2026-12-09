@@ -17,11 +17,11 @@ motor-off and healthy states from the browser dashboard, run the unstable-state
 self-test, then load the shaft and watch the node latch FAULT and recover. The
 motor runs from its own 12 V supply; the ESP32 is connected only to the ADXL345.
 
-## Paper
+## Technical report
 
-`paper/relative-baseline-vibration-monitoring-esp32-adxl345.pdf` — "Relative-Baseline Vibration Monitoring on a
-Low-Cost Microcontroller: Why Frozen Fault Classifiers Failed on an Unstable
-Small Motor" (6 pp, submitted to an Industrial IoT venue).
+`paper/relative-baseline-vibration-monitoring-esp32-adxl345.pdf` — a 6-page
+technical report on the relative-baseline detector, the head-to-head replay and
+the measured limits. This is project documentation, not a published paper.
 
 ## Hardware
 
@@ -36,7 +36,7 @@ Small Motor" (6 pp, submitted to an Industrial IoT venue).
 
 | Path | What |
 |---|---|
-| `paper/` | camera paper PDF |
+| `paper/` | 6-page technical report PDF |
 | `firmware/15_selftrain.ino` | v11.1 on-device baseline firmware |
 | `firmware/latency_test_build/` | instrumented build for timing runs |
 | `ml/detectors.py`, `run_head_to_head.py`, `validate_port.py` | offline LR / kNN / V11 replay, reproduces logged figures |
@@ -53,7 +53,7 @@ Small Motor" (6 pp, submitted to an Industrial IoT venue).
   misses small faults (fault/healthy ≈ 1.04–1.08, below its x1.40 rule).
   LR/kNN partly catch those with far more false alarms. See
   `results/head_to_head/summary.md`. No single winner — that contrast is the
-  paper's story.
+  report's story.
 - **Logged classifier figure:** 93.9% RF leave-one-out accuracy on the **R1+R1b
   sessions only** (`results/head_to_head/validate_port.txt`). Cite with scope.
 - **Memory:** Flash 1,001,339 / 1,310,720 B (76%), static RAM 50,828 /
