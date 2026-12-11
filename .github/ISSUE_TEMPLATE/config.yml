@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question
+    url: https://github.com/Tarakesh17/esp32-motor-fault-tinyml/discussions
+    about: Ask here instead of opening an issue.
+  - name: Security report
+    url: https://github.com/Tarakesh17/esp32-motor-fault-tinyml/security/advisories/new
+    about: Report vulnerabilities privately, never in a public issue.
