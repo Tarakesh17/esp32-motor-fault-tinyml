@@ -24,7 +24,7 @@ import matplotlib.pyplot as plt
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "07_head_to_head"))
 from detectors import V11, FS, HOP, HOP_S, SAMPLES, load_z, frames, win_rms, OFF_FILE
 
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")
+OUT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results", "slow_onset"))
 os.makedirs(OUT, exist_ok=True)
 
 NOISE_SETS = {

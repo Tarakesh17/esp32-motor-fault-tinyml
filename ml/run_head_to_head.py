@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 from detectors import (ROUNDS, OFF_FILE, UNLABELLED, FS, HOP_S, load_z, fs_of, frames, win_rms,
                        V11, lr_features, lr_model, knn_features, knn_model, latch_alarms)
 
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")
+OUT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results", "head_to_head"))
 os.makedirs(OUT, exist_ok=True)
 
 # ------------------------------------------------------------ catalogue

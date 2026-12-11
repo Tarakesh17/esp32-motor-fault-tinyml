@@ -26,6 +26,7 @@ for name, files in SETS.items():
                                                           class_weight="balanced", random_state=42))]:
         acc = [accuracy_score(y[s == t], fac().fit(X[s != t], y[s != t]).predict(X[s == t])) for t in np.unique(s)]
         lines.append(f"{name:48s} {cn:6s} LOSO mean={np.mean(acc):.3f} per-session={[round(a, 2) for a in acc]}")
-out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results", "validate_port.txt")
+out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results", "head_to_head", "validate_port.txt"))
+os.makedirs(os.path.dirname(out), exist_ok=True)
 open(out, "w").write("\n".join(lines) + "\n")
 print("\n".join(lines))

@@ -17,7 +17,7 @@ import numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "07_head_to_head"))
 from detectors import V11, FS, HOP, HOP_S, SAMPLES, load_z, frames, win_rms, OFF_FILE
 
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")
+OUT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results", "latency"))
 os.makedirs(OUT, exist_ok=True)
 rng = np.random.default_rng(2026)
 OFF_THR = V11.calibrate_off(win_rms(frames(load_z(OFF_FILE))[0]))

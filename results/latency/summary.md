@@ -26,7 +26,7 @@ No timing log, scope trace or video of a real fault-onset -> alarm exists in the
 
 300 onsets per gain per noise set. Exact V11 port, calibrated on the first 15 s.
 
-| Noise | Gain | Onsets alarmed | Fast-lane share | Median latency (s) | 5th-95th percentile (s) | Min / max (s) | False alarms before onset |
+| Noise | Gain | Onsets alarmed within 8 s | Fast-lane share | Median latency (s) | 5th-95th percentile (s) | Min / max (s) | False alarms before onset |
 |---|---|---|---|---|---|---|---|
 | R3 | 1.5 | 10/300 | 0% | 5.14 | 3.02 - 7.81 | 2.98 / 7.87 | 0 |
 | R3 | 1.6 | 254/300 | 8% | 3.33 | 2.51 - 6.82 | 1.74 / 7.85 | 0 |
