@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Relative-Baseline Vibration Monitoring on a Low-Cost Microcontroller"
+abstract: >-
+  ESP32-WROOM-32 + ADXL345 vibration monitor for small motors. The firmware
+  learns each motor's own vibration baseline on-device and alarms on sustained
+  relative change. The repository includes firmware, replay code and
+  reproducible results for the head-to-head comparison, latency and slow-onset
+  analysis.
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/Tarakesh17/esp32-motor-fault-tinyml"
+authors:
+  - family-names: "Tarakesh"
+    given-names: "M. K. P."
+  - family-names: "Veeru Madhav"
+    given-names: "M."
+  - family-names: "Arulananth"
+    given-names: "T. S."
+  - family-names: "Suresh Kumar"
+    given-names: "P."
